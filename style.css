@@ -1,0 +1,14 @@
+body {
+  background: #f1f7e9;
+  color: #17301f;
+  font: 26px/1.5 Arial, sans-serif;
+  padding: 24px 60px;
+}
+h1 { font-size: 68px; margin: 0; }
+ul { display: flex; gap: 20px; padding: 0; }
+li {
+  background: #1c7a45; color: white;
+  list-style: none; flex: 1;
+  padding: 44px 26px; border-radius: 18px;
+}
+a { color: #2c9a58; }
