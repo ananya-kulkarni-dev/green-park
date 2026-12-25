@@ -1,4 +1,4 @@
 # Green Park
 
-A website where teams find a sports ground.
+A website where teams book a sports ground.
 
